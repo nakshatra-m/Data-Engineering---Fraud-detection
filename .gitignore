@@ -1,0 +1,46 @@
+# .gitignore for Fraud Detection Pipeline
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Models and artifacts
+models/*.pkl
+models/*.joblib
+
+# Data
+data/processed_data.csv
+data/*.pkl
+
+# Reports and logs
+reports/
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
